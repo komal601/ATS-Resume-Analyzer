@@ -1,0 +1,25 @@
+# Resume scans and local configuration
+backend/data/
+uploads/
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Vite and npm
+node_modules/
+dist/
+.vite/
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
